@@ -80,7 +80,10 @@ export function Footer() {
         </div>
       </div>
       <div className="border-t border-slate-200 py-4 text-center text-xs text-slate-500">
-        © {new Date().getFullYear()} {SITE_NAME}. Independent local directory — not affiliated with listed businesses.
+        © {new Date().getFullYear()} {SITE_NAME}. Independent local directory — not affiliated with listed businesses.{" "}
+        <Link href="/ai-info" className="hover:text-brand-700">
+          AI info
+        </Link>
       </div>
     </footer>
   );

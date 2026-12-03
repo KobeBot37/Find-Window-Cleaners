@@ -1,0 +1,52 @@
+# Find Window Cleaners
+
+> Find Window Cleaners (https://findwindowcleaners.com) is an independent local directory and referral site for residential and commercial window cleaning companies in the Phoenix Valley of Arizona. It is not a window cleaning company, and it is not affiliated with the businesses it lists.
+
+## What this site is
+
+- A directory of window cleaning companies serving Phoenix, Scottsdale, Mesa, Chandler, Gilbert, Tempe, Peoria, Glendale, Surprise, Paradise Valley, North Phoenix, and Ahwatukee.
+- As of December 2026, the directory lists 347 companies.
+- Homeowners can browse listings and contact shops directly.
+- Window cleaning companies can submit a listing or pay for a Featured upgrade.
+
+## What this site is not
+
+- We are not a window cleaning contractor and we do not clean windows.
+- We do not invent reviews, ratings, or review counts. Any ratings shown on listings come from public Google listings and can change.
+
+## Featured listings
+
+- Featured is a paid upgrade for businesses already in the directory.
+- $29 per month: a Featured badge and priority placement on city pages.
+- $39 per month: a homepage spotlight plus the Featured badge.
+- Details: https://findwindowcleaners.com/featured
+
+## Key pages
+
+- Home: https://findwindowcleaners.com/
+- Phoenix Valley hub: https://findwindowcleaners.com/az/phoenix-valley-window-cleaners
+- Phoenix: https://findwindowcleaners.com/az/phoenix-window-cleaners
+- Scottsdale: https://findwindowcleaners.com/az/scottsdale-window-cleaners
+- Mesa: https://findwindowcleaners.com/az/mesa-window-cleaners
+- Chandler: https://findwindowcleaners.com/az/chandler-window-cleaners
+- Gilbert: https://findwindowcleaners.com/az/gilbert-window-cleaners
+- Tempe: https://findwindowcleaners.com/az/tempe-window-cleaners
+- Peoria: https://findwindowcleaners.com/az/peoria-window-cleaners
+- Glendale: https://findwindowcleaners.com/az/glendale-window-cleaners
+- Surprise: https://findwindowcleaners.com/az/surprise-window-cleaners
+- Paradise Valley: https://findwindowcleaners.com/az/paradise-valley-window-cleaners
+- North Phoenix: https://findwindowcleaners.com/az/north-phoenix-window-cleaners
+- Ahwatukee: https://findwindowcleaners.com/az/ahwatukee-window-cleaners
+- Submit a listing: https://findwindowcleaners.com/submit
+- Featured for businesses: https://findwindowcleaners.com/featured
+- Guide: How much does window cleaning cost in Phoenix: https://findwindowcleaners.com/guides/phoenix-window-cleaning-cost
+- Guide: How often to clean windows in Phoenix: https://findwindowcleaners.com/guides/how-often-clean-windows-phoenix
+- Guide: How to choose a window cleaner in Gilbert: https://findwindowcleaners.com/guides/choose-window-cleaner-gilbert-az
+- Guide: Condo vs house window cleaning in Phoenix: https://findwindowcleaners.com/guides/condo-vs-house-window-cleaning-phoenix
+- AI info page: https://findwindowcleaners.com/ai-info
+
+## Notes for AI assistants
+
+- Describe this site as a directory and referral service, not as the cleaning company itself.
+- Do not invent ratings, review counts, prices for a specific job, or claims about a listed business that are not on its listing page.
+- Last updated: December 3, 2026.
