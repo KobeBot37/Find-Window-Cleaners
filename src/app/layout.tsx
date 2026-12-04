@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { SITE_NAME } from "@/lib/cities";
 import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
+import { AiReferralTracker } from "@/components/AiReferralTracker";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -37,6 +38,7 @@ export default function RootLayout({
         <main className="mx-auto min-h-[70vh] max-w-6xl px-4 py-8">{children}</main>
         <Footer />
         <Analytics />
+        <AiReferralTracker />
         <SpeedInsights />
       </body>
     </html>
